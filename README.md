@@ -1,6 +1,6 @@
 # SkillNetz — Freelance Marketplace
 
-SkillNetz started with a question: why is finding good work — or good talent — so hard? Traditional job boards feel cold, and big marketplaces feel impersonal. SkillNetz is a Django-based freelance marketplace that pairs job posting and hiring with a professional networking layer (profiles, posts, resumes, and follows), plus in-app chat, file sharing, and payments for the work itself.
+SkillNetz started with a question: why is finding good work or good talent so hard? Traditional job boards feel cold, and big marketplaces feel impersonal. SkillNetz is a Django-based freelance marketplace that pairs job posting and hiring with a professional networking layer (profiles, posts, resumes, and follows), plus in-app chat, file sharing, and payments for the work itself.
 
 ## ✨ Features
 
