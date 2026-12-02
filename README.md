@@ -166,20 +166,7 @@ Visit `http://127.0.0.1:8000/` in your browser.
 | `/aboutus/` | About page |
 | `/admin/` | Django admin |
 
-## ⚠️ Notes & known considerations
-
-This looks like a student/portfolio project, so a few things are worth flagging before using it beyond local development:
-
-- **Secrets in the repo**: an `.env` file and a pre-populated `db.sqlite3` are committed. Treat any keys inside as compromised and rotate them.
-- **`DEBUG = True`** and **`ALLOWED_HOSTS = ['*']`** are hardcoded in `settings.py` — fine for local dev, unsafe for production.
-- **CSRF exemption**: the `success` (payment confirmation) view is marked `@csrf_exempt`.
-- **Payout flow**: `collect_money` makes direct, unauthenticated-looking REST calls to the Razorpay Payouts API with a hardcoded `account_number` — review and adapt before using with real funds.
-- No automated test coverage beyond the default empty `tests.py` stubs in each app.
 
 ## 🤝 Contributing
 
 Issues and pull requests are welcome. If you plan to work on payments or auth, please do so against a Razorpay **test** account and a disposable email account.
-
-## 📄 License
-
-No license file is currently included in the repository — treat the code as "all rights reserved" until a license is added.
